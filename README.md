@@ -1,82 +1,58 @@
-  ![Matrix SVG](https://raw.githubusercontent.com/rodrigograca31/rodrigograca31/master/matrix.svg)
-<p>
-  <h1 align="center"><b>Hello there, I'm Ayush 👋</b></h1>
-</p>
-
+![Matrix SVG](https://raw.githubusercontent.com/rodrigograca31/rodrigograca31/master/matrix.svg)
+<h1 align="center">Ayush Kamath</h1>
+<p align="center"><strong>Software engineering &amp; data systems</strong></p>
 
 <p align="center">
-
 <a href="https://www.linkedin.com/in/-ayush-kamath/"><img src="https://img.shields.io/badge/linkedin-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>&nbsp;
 <a href="mailto:ak8p@mtmail.mtsu.edu?subject=Hello%20Ayush">
   <img src="https://img.shields.io/badge/Email-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white" alt="Email"/>
-</a></p>
+</a>&nbsp; <a href="https://ayush-kamath-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-102B49?style=for-the-badge" alt="Portfolio"></a></p>
 
-<br>
+<img align="right" width="128" alt="Typing animation" src="https://i.pinimg.com/originals/e4/26/70/e426702edf874b181aced1e2fa5c6cde.gif" />
 
-<img align="right" height="270px" alt="GIF" src="https://i.pinimg.com/originals/e4/26/70/e426702edf874b181aced1e2fa5c6cde.gif" />
+## About me
 
-### I am a grad student at MTSU
-- 🔭 I’m currently working on my Portfolio Website :grin:
-- 🌱 I’m currently learning about the Analysis of Algorithms
-- 📬 How to reach me: [Let's get in touch!](https://www.linkedin.com/in/-ayush-kamath/)
+I build data pipelines and full-stack applications. My projects preserve manual edits during Gmail sync and keep replayed sales out of retail totals.
 
+**M.S. Computer Science · Software Development Concentration**  
+Middle Tennessee State University · Expected August 2027
 
-<br>
+Based in the Nashville area · Open to U.S. relocation for the right opportunity.
 
-### 🚀 What I Do
+[Engineering case studies](https://ayush-kamath-portfolio.vercel.app/#work) · [Résumé](https://ayush-kamath-portfolio.vercel.app/Ayush-Kamath-Resume.pdf)
 
-- 💻 Build full-stack applications with **React, TypeScript, Node.js, Python, and SQL**
-- 🤖 Develop AI-powered applications using the **OpenAI and Google Gemini APIs**
-- 🧠 Studying **algorithms, data structures, software design, and parallel processing**
-- 🛠️ Use modern developer tooling including **Docker, Git, Cursor, and GitHub Copilot**
-- 🔬 Apply data analysis and machine learning techniques to large datasets
-- 👨‍🏫 Teach Python while helping 100+ students develop strong programming fundamentals
+## Selected engineering work
 
-### 🏆 Highlights
+**[EyesOnDev](https://github.com/ayushkamath0/eyesondev)** · [Demo](https://eyesondev.vercel.app/)  
+I built a Python ingestion pipeline and a React reader for engineering updates, backed by PostgreSQL. Median ingestion was **2.53× faster** in a controlled local replay.
 
-- 🎓 **HackMT '26 Scholarship Recipient** — selected as 1 of 2 recipients among 120+ participants
-- 🏅 **Hackers' Choice Award — HackMT 2025**
-- 🥇 **1st Place — HackMT 2024**
-- 👥 **Former President of MTSU ACM**, growing active membership by 50+ students
-- 🎤 Organized technical panels featuring engineering leaders from **CGI, Caterpillar, and Asurion** for 120+ attendees
-- 📊 Built Python data pipelines processing **10,000+ vulnerability records** as Web3 Security Data Analyst Extern.
-- 🎓 **Learning Assistant — MTSU:** Supported **80+ students** through problem-solving and coursework for a biology course.
-- 📈 **Social Media Specialist — MTSU:** Increased Instagram views **611%** and engagement **267%** through data-driven optimization.
-- 🏆 **Honors Certificate:** Received recognition from MTSU University Honors College for completing 18+ hours of honors category courses.
+**[JobTrackHub](https://github.com/ayushkamath0/JobTrackHub)** · [Demo](https://jobtrackhub-demo.vercel.app/)  
+On a graduate team, I implemented Gmail OAuth, synchronization, deduplication, classification, guarded updates and editable replies across eight merged PRs. The synthetic preview uses scripted email without live Gmail, Gemini inference or sending.
 
-<br>
+**[RetailPulse](https://github.com/ayushkamath0/retailpulse-spark)** · [Demo](https://retailpulse-spark.vercel.app/)  
+My graduate PySpark assignment explicitly incorporated AI-assisted development. I reconciled 48,000 aggregate groups after removing 200,000 replay rows from 10.2 million synthetic events. A local test measured a **1.81× median speedup** with eight Spark slots versus one.
 
-### Languages and Tools:
+**[WellTune Daylight](https://github.com/ayushkamath0/welltune-daylight)** · [Demo](https://welltune-daylight.vercel.app/)  
+I extended a team project with isolated fictional sessions and historical snapshots. Indexed queries cut latency by **90–91%** on 100,000 synthetic records in a local test.
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white)
+**[Salish Sea Research Atlas](https://github.com/ayushkamath0/salish-sea-research-atlas)** · [Demo](https://salish-sea-research-atlas.vercel.app/)  
+I used Python, PostGIS and D3 to compare reported sightings across 445 cells and validate 6,675 scores. The maps describe reporting patterns, not population size.
 
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
-![RESTful APIs](https://img.shields.io/badge/RESTful%20APIs-005571?style=flat-square)
+## Teaching, analysis and leadership
 
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=FF9900)
-![EC2](https://img.shields.io/badge/EC2-FF9900?style=flat-square&logo=amazonec2&logoColor=white)
-![S3](https://img.shields.io/badge/S3-569A31?style=flat-square&logo=amazons3&logoColor=white)
-![Lambda](https://img.shields.io/badge/Lambda-FF9900?style=flat-square&logo=awslambda&logoColor=white)
+- **Graduate Teaching Assistant** · Supported 35 students across two C++ lab sections. I graded approximately 700 programming assignments and gave feedback on correctness, logic and implementation.
+- **Web3 Security Data Analyst Extern** · I contributed to a cohort-wide Google document compiling approximately 10,000 smart-contract vulnerability records. I used Python for exploratory analysis across roughly 30 risk categories. The [public notebooks](https://github.com/ayushkamath0/Smart-Contract-Risk-Analysis) cover a smaller sample of 635 records.
+- **Association for Computing Machinery (ACM)** · Chapter secretary, January 2024 to January 2025. President, January 2025 to May 2026. I helped grow active membership by 50+ and organized engineering panels for 120+ attendees.
 
-![OpenAI API](https://img.shields.io/badge/OpenAI%20API-412991?style=flat-square&logo=openai&logoColor=white)
-![Google Gemini API](https://img.shields.io/badge/Gemini%20API-4285F4?style=flat-square&logo=googlegemini&logoColor=white)
-![Cursor](https://img.shields.io/badge/Cursor-000000?style=flat-square&logo=cursor&logoColor=white)
-![GitHub Copilot](https://img.shields.io/badge/GitHub%20Copilot-000000?style=flat-square&logo=githubcopilot&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+## Recognition
 
-<br>
+[AWS Certified Cloud Practitioner](https://www.credly.com/badges/a6448914-ba54-41ae-9320-b3b5763798e6/linked_in)
 
-<p align="center">
-  <img src="./profile/top-langs.svg" width="37%" alt="Ayush's Top Languages">
-</p>
+**HackMT** · [2026 scholarship recipient](https://mtsunews.com/2026/02/06/2026-hackmt-computer-science/) · [2025 Hackers’ Choice team award](https://mtsunews.com/2025/02/03/mtsu-computer-science-hackmt-2025/) · [2024 first-place team](https://mtsusidelines.com/2024/01/31/students-hack-for-36-straight-hours-at-hackmt/)
+
+## Languages and tools
+
+![Python](https://img.shields.io/badge/Python-102B49?style=flat-square) ![TypeScript](https://img.shields.io/badge/TypeScript-102B49?style=flat-square) ![C++](https://img.shields.io/badge/C%2B%2B-102B49?style=flat-square) ![Java](https://img.shields.io/badge/Java-102B49?style=flat-square) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-102B49?style=flat-square) ![PySpark](https://img.shields.io/badge/PySpark-102B49?style=flat-square) ![React](https://img.shields.io/badge/React-102B49?style=flat-square) ![Docker](https://img.shields.io/badge/Docker-102B49?style=flat-square)
+
+**Development assistants** · OpenAI Codex, Claude, Cursor, GitHub Copilot  
+**Application integrations** · OpenAI API, Google Gemini API
